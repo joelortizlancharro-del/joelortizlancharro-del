@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,50:00F0FF,100:FF003C&height=200&section=header&text=JOEL%20ORTIZ&fontSize=64&fontColor=0a0a0a&fontAlignY=38&desc=DESARROLLADOR%20DE%20SOFTWARE%20EN%20FORMACI%C3%93N%20%C2%B7%202.%C2%BA%20DAM&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=00F0FF&center=true&vCenter=true&width=640&lines=Desarrollador+de+software+en+formaci%C3%B3n;2.%C2%BA+de+DAM;Pr%C3%A1cticas+en+sistemas+ERP-CRM;Java+%C2%B7+PHP+%C2%B7+C%23" alt="Presentación animada"/>
+
 [![Correo](https://img.shields.io/badge/CORREO-joel.ortizlancharro%40gmail.com-FCEE0A?style=for-the-badge&logo=gmail&logoColor=0a0a0a&labelColor=0a0a0a)](mailto:joel.ortizlancharro@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-joelortizlancharro--del-00F0FF?style=for-the-badge&logo=github&logoColor=0a0a0a&labelColor=0a0a0a)](https://github.com/joelortizlancharro-del)
 
@@ -59,6 +61,20 @@ Me gusta construir software que resuelve problemas reales: aplicaciones de escri
 </div>
 
 ---
+
+---
+
+## `// Contribuciones`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joelortizlancharro-del/joelortizlancharro-del/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joelortizlancharro-del/joelortizlancharro-del/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/joelortizlancharro-del/joelortizlancharro-del/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
 
 ## `// Contacto`
 
