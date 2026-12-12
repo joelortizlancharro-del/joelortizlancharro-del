@@ -1,35 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,50:00F0FF,100:FF003C&height=220&section=header&text=JOEL%20ORTIZ&fontSize=72&fontColor=0a0a0a&fontAlignY=38&desc=%3E%3E%20SOFTWARE%20DEVELOPER%20%7C%202.%C2%BA%20DAM%20%7C%20NIGHT%20CITY%20READY&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,50:00F0FF,100:FF003C&height=200&section=header&text=JOEL%20ORTIZ&fontSize=64&fontColor=0a0a0a&fontAlignY=38&desc=DESARROLLADOR%20DE%20SOFTWARE%20EN%20FORMACI%C3%93N%20%C2%B7%202.%C2%BA%20DAM&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
 
-[![Correo](https://img.shields.io/badge/📩_CONTACTO-joel.ortizlancharro%40gmail.com-FCEE0A?style=for-the-badge&labelColor=0a0a0a)](mailto:joel.ortizlancharro@gmail.com)
+[![Correo](https://img.shields.io/badge/CORREO-joel.ortizlancharro%40gmail.com-FCEE0A?style=for-the-badge&logo=gmail&logoColor=0a0a0a&labelColor=0a0a0a)](mailto:joel.ortizlancharro@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-joelortizlancharro--del-00F0FF?style=for-the-badge&logo=github&logoColor=0a0a0a&labelColor=0a0a0a)](https://github.com/joelortizlancharro-del)
-[![Estado](https://img.shields.io/badge/ESTADO-EN_PRÁCTICAS_ERP--CRM-FF003C?style=for-the-badge&labelColor=0a0a0a)](https://github.com/joelortizlancharro-del)
-
-```text
-╔══════════════════════════════════════════════════════════════╗
-║  >_ SISTEMA: JOEL_ORTIZ.EXE                                  ║
-║  >_ CLASE: DESARROLLADOR DE SOFTWARE EN FORMACIÓN            ║
-║  >_ NIVEL: 2.º DAM · PRÁCTICAS ERP-CRM                       ║
-║  >_ MISIÓN: CONSTRUIR SOFTWARE QUE RESUELVA PROBLEMAS REALES ║
-╚══════════════════════════════════════════════════════════════╝
-```
 
 </div>
 
 ---
 
-## ⚡ `// SOBRE_MÍ`
+## `// Sobre mí`
 
-Estudiante de **segundo curso de Desarrollo de Aplicaciones Multiplataforma (DAM)** y actualmente en **prácticas trabajando con sistemas ERP-CRM**, donde resuelvo incidencias, corrijo problemas técnicos y añado funcionalidades que pide el cliente.
+Estudiante de **segundo curso de Desarrollo de Aplicaciones Multiplataforma (DAM)**, actualmente en **prácticas trabajando con sistemas ERP-CRM**, donde resuelvo incidencias, corrijo problemas técnicos y añado funcionalidades que pide el cliente.
 
 Me gusta construir software que resuelve problemas reales: aplicaciones de escritorio, proyectos web, videojuegos y herramientas de seguridad. Sigo de cerca la **tecnología, la inteligencia artificial y las telecomunicaciones**, y aprendo mejor creando proyectos que puedo enseñar.
 
-> *«En Night City, el código es tu mejor cromo.»*
-
 ---
 
-## 🛠️ `// ARSENAL_TECNOLÓGICO`
+## `// Tecnologías`
 
 <div align="center">
 
@@ -44,24 +32,24 @@ Me gusta construir software que resuelve problemas reales: aplicaciones de escri
 
 ---
 
-## 🎮 `// MISIONES_DESTACADAS`
+## `// Proyectos destacados`
 
-| ⚡ Proyecto | 📡 Descripción | 🧬 Stack |
+| Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
-| [E-commerce-Project](https://github.com/joelortizlancharro-del/E-commerce-Project) | Proyecto de comercio electrónico | `Java` |
-| [Quiz](https://github.com/joelortizlancharro-del/Quiz) | Aplicación web de preguntas y respuestas | `HTML` |
-| [JocFPS](https://github.com/joelortizlancharro-del/JocFPS) | Videojuego FPS en primera persona | `C#` |
-| [Esprinta](https://github.com/joelortizlancharro-del/Esprinta) | Aplicación Java en desarrollo | `Java` |
-| [Hash_Salt](https://github.com/joelortizlancharro-del/Hash_Salt) | Seguridad: hash con salt | `Java` |
-| [PHPpersistencies](https://github.com/joelortizlancharro-del/PHPpersistencies) | Persistencia de datos en PHP | `PHP` |
+| [E-commerce-Project](https://github.com/joelortizlancharro-del/E-commerce-Project) | Proyecto de comercio electrónico | Java |
+| [Quiz](https://github.com/joelortizlancharro-del/Quiz) | Aplicación web de preguntas y respuestas | HTML |
+| [JocFPS](https://github.com/joelortizlancharro-del/JocFPS) | Videojuego FPS en primera persona | C# |
+| [Esprinta](https://github.com/joelortizlancharro-del/Esprinta) | Aplicación Java en desarrollo | Java |
+| [Hash_Salt](https://github.com/joelortizlancharro-del/Hash_Salt) | Seguridad: hash con salt | Java |
+| [PHPpersistencies](https://github.com/joelortizlancharro-del/PHPpersistencies) | Persistencia de datos en PHP | PHP |
 
 ---
 
-## 📡 `// ESTADO_DEL_SISTEMA`
+## `// Actualmente`
 
 - 🎓 **Formación:** cursando 2.º de DAM.
 - 💼 **Prácticas:** implantación y adaptación de sistemas ERP-CRM, desarrollo de componentes personalizados y resolución de incidencias.
-- 🌱 **Actualizando:** desarrollo de aplicaciones, seguridad y buenas prácticas de código.
+- 🌱 **Aprendiendo:** desarrollo de aplicaciones, seguridad y buenas prácticas de código.
 
 <div align="center">
 
@@ -72,15 +60,14 @@ Me gusta construir software que resuelve problemas reales: aplicaciones de escri
 
 ---
 
-## 📩 `// ABRIR_CANAL_DE_CONTACTO`
+## `// Contacto`
 
-¿Quieres hablar de un proyecto, unas prácticas o una oportunidad?
-Transmite a **[joel.ortizlancharro@gmail.com](mailto:joel.ortizlancharro@gmail.com)**.
+Si quieres hablar de un proyecto, unas prácticas o una oportunidad, escríbeme a **[joel.ortizlancharro@gmail.com](mailto:joel.ortizlancharro@gmail.com)**.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF003C,50:00F0FF,100:FCEE0A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF003C,50:00F0FF,100:FCEE0A&height=110&section=footer" width="100%"/>
 
-*`// FIN_DE_LA_TRANSMISIÓN — Gracias por visitar mi perfil.`*
+*Gracias por visitar mi perfil.*
 
 </div>
